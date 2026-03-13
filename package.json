@@ -18,7 +18,7 @@
     "@theguild/remark-mermaid": "^0.3.0",
     "@types/mdx": "2.0.13",
     "mermaid": "^11.12.2",
-    "next": "16.0.3",
+    "next": "16.0.10",
     "nextra": "4.6.1",
     "nextra-theme-blog": "4.6.1",
     "nextra-theme-docs": "4.6.1",
